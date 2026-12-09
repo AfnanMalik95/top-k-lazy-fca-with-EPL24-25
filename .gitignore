@@ -1,0 +1,33 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Data files (keep README/gitkeep, ignore data files)
+data/raw/*
+!data/raw/README.md
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/README.md
+!data/processed/.gitkeep
+
+# Generated outputs
+outputs/
+
+# macOS system files
+.DS_Store
+
+# Local course references and source-data copies
+/lectures/
+/data/epl_player_stats_24_25.csv
+/notebooks/epl_player_stats_24_25.csv
